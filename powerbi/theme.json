@@ -1,0 +1,25 @@
+{
+  "name": "Indian Air Quality - Dark",
+  "dataColors": ["#35A7FF", "#FF8C42", "#F94144", "#F9C74F", "#43AA8B", "#577590", "#9B5DE5"],
+  "firstLevelElements": "#F5F7FA",
+  "secondLevelElements": "#C5D2E1",
+  "thirdLevelElements": "#30465B",
+  "fourthLevelElements": "#9BAFC4",
+  "background": "#071426",
+  "secondaryBackground": "#0D1B2A",
+  "tableAccent": "#35A7FF",
+  "textClasses": {
+    "callout": {"fontFace": "Segoe UI Semibold", "color": "#F5F7FA"},
+    "title": {"fontFace": "Segoe UI Semibold", "color": "#F5F7FA"},
+    "header": {"fontFace": "Segoe UI Semibold", "color": "#F5F7FA"},
+    "label": {"fontFace": "Segoe UI", "color": "#C5D2E1"},
+    "lightLabel": {"color": "#C5D2E1"},
+    "smallLightLabel": {"color": "#C5D2E1"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "title": [{"fontColor": {"solid": {"color": "#F5F7FA"}}, "fontSize": 12}],
+      "background": [{"show": true, "color": {"solid": {"color": "#0D1B2A"}}, "transparency": 5}]
+    }}
+  }
+}

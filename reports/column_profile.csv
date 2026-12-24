@@ -1,0 +1,7 @@
+Column,Data Type,Missing Values,Missing Percentage,Unique Values
+date,str,0,0.0,3154
+City,str,0,0.0,277
+No. Stations,str,140,0.05,46
+Air Quality,str,0,0.0,7
+Index Value,int64,0,0.0,497
+Prominent Pollutant,str,1,0.0,69

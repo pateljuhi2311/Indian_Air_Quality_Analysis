@@ -1,0 +1,27 @@
+Dataset: India_AQI_Bulletins_Master.csv
+Rows: 299974
+Columns: 6
+
+<class 'pandas.DataFrame'>
+RangeIndex: 299974 entries, 0 to 299973
+Data columns (total 6 columns):
+ #   Column               Non-Null Count   Dtype
+---  ------               --------------   -----
+ 0   date                 299974 non-null  str  
+ 1   City                 299974 non-null  str  
+ 2   No. Stations         299834 non-null  str  
+ 3   Air Quality          299974 non-null  str  
+ 4   Index Value          299974 non-null  int64
+ 5   Prominent Pollutant  299973 non-null  str  
+dtypes: int64(1), str(5)
+memory usage: 13.7 MB
+
+
+COLUMN PROFILE
+             Column Data Type  Missing Values  Missing Percentage  Unique Values
+               date       str               0                0.00           3154
+               City       str               0                0.00            277
+       No. Stations       str             140                0.05             46
+        Air Quality       str               0                0.00              7
+        Index Value     int64               0                0.00            497
+Prominent Pollutant       str               1                0.00             69

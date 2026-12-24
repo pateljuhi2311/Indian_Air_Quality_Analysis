@@ -1,0 +1,5 @@
+Average AQI = AVERAGE('india_aqi_analysis'[aqi])
+Maximum AQI = MAX('india_aqi_analysis'[aqi])
+City-Day Records = COUNTROWS('india_aqi_analysis')
+Cities Covered = DISTINCTCOUNT('india_aqi_analysis'[city])
+Pollutant Reports = COUNTROWS('india_aqi_analysis')

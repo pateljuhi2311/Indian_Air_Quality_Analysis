@@ -1,0 +1,7 @@
+Column,Data Type
+date,str
+City,str
+No. Stations,str
+Air Quality,str
+Index Value,int64
+Prominent Pollutant,str
